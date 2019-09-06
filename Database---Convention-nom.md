@@ -4,7 +4,7 @@ Nom des bases :
 * NEYHOS_STUDIO_PROD
 
 Nom des tables : 
-* NS_Accounts
+* NS_ACCOUNTS
 
 Nom des colonnes : 
 * ACCOUNT_ID
